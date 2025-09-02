@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habitante do Mundo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="cabecalho">
+        <div class="navbar navbar-expand-lg">
+            <div class="container">
+                <h1>
+                    <img src="lib/icons/logo.JPG">
+                </h1>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <nav class="collapse navbar-collapse justify-content-end" id="menu">
+                    <ul class="nav nav-pills navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link active" href="#sobre">Sobre</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#cursos">Cursos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#destinos">Destinos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#contato">Contato</a>
+                            </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <section class="d-flex">
+        <div id="sobre">
+            <span>Viva seu sonho,</span>
+            <p>A Habitantes do Mundo está aqui para te ajudar na busca do tão sonhado intercâmbio.</p>
+        </div>
+        <div id="imagem-principal">
+            <img src="https://bravatraining.com.br/wp-content/uploads/2021/05/2021-05-como-planejar-um-intercambio.jpg" alt="Imagem de jovens olhando um globo físico e dando risada">
+        </div>
+    </section>
+    <section>
+        <div class="container" id="cursos">
+            <div class="row p-4">
+                <div class="col-md-4 mb-4 d-flex">
+                    <div class="card h-100">
+                        <img id="icone" class="mx-auto d-block my-3" style="width: 20vw; height: 28vh;" src="lib/icons/learning_10426202.png" alt=""/>
+                        <div class="card-header">
+                            <h4 class="card-title text-center">General course</h4>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <p class="card-text flex-grow-1">Se você deseja vivenciar uma nova experiência cultural e atingir o melhor nível possível com aulas intensivas, este curso é para você! Todas as aulas para adultos acontecem 5 dias por semana, de segunda a sexta-feira, com os melhores professores de inglês experientes.</p>
+                            <a href="#" class="btn btn-primary mt-auto mx-auto w-75">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 d-flex">
+                    <div class="card h-100">
+                        <img class="mx-auto d-block my-3" style="width: 20vw; height: 28vh" src="lib/icons/e-certificate_17240627.png" alt=""/>
+                        <div class="card-header">
+                            <h4 class="card-title text-center">IELTS course</h4>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <p class="card-text flex-grow-1">Curso destinado para quem busca as melhores notas na prova de proeficiência IELTS e assim conseguir a tão sonhada vaga na universidade ou cargo desejado. Curso com aulas intensivas de segunda a sexta-feira</p>
+                            <a href="#" class="btn btn-primary mt-auto mx-auto w-75">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4 d-flex">
+                    <div class="card h-100">
+                        <img class="mx-auto d-block my-3" style="width: 20vw; height: 28vh" src="lib/icons/learning_10051578.png" alt=""/>
+                        <div class="card-header">
+                            <h4 class="card-title text-center">Technician course</h4>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <p class="card-text flex-grow-1">Se você deseja vivenciar uma nova experiência cultural e atingir o melhor nível possível com aulas intensivas, este curso é para você! Curso destinado para quem deseja aprimorar a carreira e o inglês com aulas focadas no mercado de trabalho. </p>
+                            <a href="#" class="btn btn-primary mt-auto mx-auto w-75">Saiba mais</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="container-carousel" style="padding-bottom: 20px;">
+        <div id="carousel-exemplo" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div data-bs-interval="3000" class="carousel-item active">
+                <img class="d-block w-100" src="lib/irlanda/bridge-230311_1280.jpg"/>
+                <div class="carousel-caption">
+                    <h2>Dublin - Irlanda</h2>
+                </div>
+            </div>
+            <div data-bs-interval="3000" class="carousel-item">
+                <img class="d-block w-100" src="lib/inglaterra/big-ben-7116305_1280.jpg" />
+                <div class="carousel-caption">
+                    <h2>Londres - Inglaterra</h2>
+                </div>
+            </div>
+            <div data-bs-interval="3000" class="carousel-item">
+                <img class="d-block w-100" src="lib/australia/australia-3905135_1280.jpg"/>
+                <div class="carousel-caption">
+                    <h2>Melbourne - Austrália</h2>
+                </div>
+            </div>
+        </div>
+        <button data-bs-target="#carousel-exemplo" data-bs-slide="prev" class="carousel-control-prev" type="button">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button data-bs-target="#carousel-exemplo" data-bs-slide="next" class="carousel-control-next" type="button">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carousel-exemplo" class="active" data-bs-slide-to="0"></button>
+            <button type="button" data-bs-target="#carousel-exemplo" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carousel-exemplo" data-bs-slide-to="2"></button>
+        </div>
+    </div>
+    </div>
+    <div>
+        <div data-bs-spy="scroll" data-bs-target="#destinos">
+            <div id="destinos" class="container">
+
+                <nav class="nav nav-tabs">
+                <button data-bs-toggle="tab" data-bs-target="#aba1" class="nav-link active" type="button">Irlanda</button>
+                <button data-bs-toggle="tab" data-bs-target="#aba2" class="nav-link" type="button">Inglaterra</button>
+                <button data-bs-toggle="tab" data-bs-target="#aba3" class="nav-link" type="button">Estados Unidos</button>
+                </nav>
+
+                <!-- Conteúdo das Abas (apenas 1 tab-content) -->
+                <div class="tab-content">
+
+                <!-- ABA 1 -->
+                <div id="aba1" class="tab-pane fade show active">
+                    <div class="container mt-4">
+                    <div class="row row-cols-1 row-cols-md-3 g-4">
+                        <!-- Cards Irlanda -->
+                        <div class="col">
+                            <div class="card h-100 text-center">
+                                <img src="lib/irlanda/bridge-230311_1280.jpg" class="mx-auto d-block my-3" style="width: 25vw; height: 30vh;" alt="Dublin">
+                                <div class="card-body">
+                                    <h5 class="card-title">Dublin</h5>
+                                    <p class="card-text">A charmosa capital da Irlanda.</p>
+                                </div>
+                                <div class="card-footer">
+                                    <a href="#" class="btn btn-primary">Saiba mais</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-center">
+                                    <img src="lib/irlanda/galway-5194111_1280.jpg" class="mx-auto d-block my-3" style="width: 25vw; height: 30vh;" alt="Galway">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Galway</h5>
+                                        <p class="card-text">A cidade do entreternimento e cultura da Irlanda.</p>
+                                    </div>
+                                    <div class="card-footer">
+                                        <a href="#" class="btn btn-primary">Saiba mais</a>
+                                    </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-center">
+                                    <img src="lib/irlanda/road-1480689_1280.jpg" class="mx-auto d-block my-3" style="width: 25vw; height: 30vh;" alt="Cork">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Cork</h5>
+                                        <p class="card-text">A segunda maior cidade da Irlanda.</p>
+                                    </div>
+                                    <div class="card-footer">
+                                        <a href="#" class="btn btn-primary">Saiba mais</a>
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- ABA 2 -->
+                <div id="aba2" class="tab-pane fade">
+                    <div class="container mt-4">
+                    <div class="row row-cols-1 row-cols-md-3 g-4">
+                        <!-- Cards Inglaterra -->
+                        <div class="col">
+                            <div class="card h-100 text-center">
+                                <img src="lib/inglaterra/big-ben-7116305_1280.jpg" class="mx-auto d-block my-3" style="width: 25vw; height: 30vh;" alt="Londres">
+                                <div class="card-body">
+                                    <h5 class="card-title">Londres</h5>
+                                    <p class="card-text">A vibrante capital da Inglaterra.</p>
+                                </div>
+                                <div class="card-footer">
+                                    <a href="#" class="btn btn-primary">Saiba mais</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-center">
+                                <img src="lib/inglaterra/street-7774793_1280.jpg" class="mx-auto d-block my-3" style="width: 25vw; height: 30vh;" alt="Manchester">
+                                <div class="card-body">
+                                    <h5 class="card-title">Manchester</h5>
+                                    <p class="card-text">A cidade mais vibrante e esportiva da Inglaterra.</p>
+                                </div>
+                                <div class="card-footer">
+                                    <a href="#" class="btn btn-primary">Saiba mais</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-center">
+                                <img src="lib/inglaterra/beatles-5364076_1280.jpg" class="mx-auto d-block my-3" style="width: 25vw; height: 30vh;" alt="Liverpool">
+                                <div class="card-body">
+                                    <h5 class="card-title">Liverpool</h5>
+                                    <p class="card-text">A cidade onde os Beatles nasceram.</p>
+                                </div>
+                                <div class="card-footer">
+                                    <a href="#" class="btn btn-primary">Saiba mais</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- ABA 3 -->
+                <div id="aba3" class="tab-pane fade">
+                    <div class="container mt-4">
+                    <div class="row row-cols-1 row-cols-md-3 g-4">
+                        <!-- Cards EUA -->
+                        <div class="col">
+                            <div class="card h-100 text-center">
+                                <img src="lib/EUA/newyork-3929104_1280.jpg" class="mx-auto d-block my-3" style="width: 25vw; height: 30vh;" alt="Nova York">
+                                <div class="card-body">
+                                    <h5 class="card-title">Nova York</h5>
+                                    <p class="card-text">A cidade que nunca dorme.</p>
+                                </div>
+                                <div class="card-footer">
+                                    <a href="#" class="btn btn-primary">Saiba mais</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-center">
+                                <img src="lib/EUA/golden-gate-bridge-4541186_1280.jpg" class="mx-auto d-block my-3" style="width: 25vw; height: 30vh;" alt="São Francisco">
+                                <div class="card-body">
+                                    <h5 class="card-title">São Francisco</h5>
+                                    <p class="card-text">Uma das melhores paisagens dos Estados Unidos.</p>
+                                </div>
+                                <div class="card-footer">
+                                    <a href="#" class="btn btn-primary">Saiba mais</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 text-center">
+                                <img src="lib/EUA/chicago-1791002_1280.jpg" class="mx-auto d-block my-3" style="width: 25vw; height: 30vh;" alt="Chicago">
+                                <div class="card-body">
+                                    <h5 class="card-title">Chicago</h5>
+                                    <p class="card-text">Um importante centro financeiro, comercial e cultural</p>
+                                </div>
+                                <div class="card-footer">
+                                    <a href="#" class="btn btn-primary">Saiba mais</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+            </div>
+        
+        <div id="contato" class="container d-flex" style="padding:4rem 0rem; justify-content: space-around; background-color: rgba(0, 0, 255, 0.189); margin-top: 20px;">
+            <div class="row">
+                <h3 class="col-6" style="width:max-content; padding-top: 30%;">Entre em contato</h3>
+            </div>
+            <form class="form-box col-6">
+                <div class="mb-3">
+                    <input type="text" id="nome" class="form-control form-control-md" placeholder="Digite seu nome">
+                </div>
+                <div class="mb-3">
+                    <input type="email" class="form-control form-control-md" placeholder="Digite seu e-mail">
+                </div>
+                <div class="mb-3">
+                    <input type="tel" class="form-control form-control-md" placeholder="Digite seu telefone">
+                </div>
+                <div class="mb-3">
+                        <label for="select"> Destino escolhido:</label>
+                        <select id="select" class="form-control">
+                            <option>Irlanda</option>
+                            <option>Inglaterra</option>
+                            <option>Estados Unidos</option>
+                            <option>Não decidido ainda</option>
+                        </select>
+                    </div>
+                <div class="d-flex justify-content-center">
+                    <button class="btn btn-primary">Entrar em contato</button>
+                </div>
+            </form>
+        </div>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

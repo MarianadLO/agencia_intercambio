@@ -1,0 +1,31 @@
+#imagem-principal img {
+max-width: 50vw;
+max-height: 80vh;
+}
+
+#sobre span {
+font-weight: 900;
+text-transform: uppercase;
+display: flex;
+justify-content: center;
+padding: 40px 30px;
+font-size: large;
+}
+
+#sobre p {
+display: flex;
+justify-content: center;
+padding: 30px;
+}
+
+.container-carousel {
+max-width: 100vw;
+}
+
+.container-carousel img {
+height: 90vh;
+}
+
+.carousel-caption h2 {
+font-size: 20px;
+}
